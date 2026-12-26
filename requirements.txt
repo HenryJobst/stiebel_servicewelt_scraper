@@ -1,6 +1,6 @@
 beautifulsoup4==4.15.0
 psycopg2-binary==2.9.13
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 requests==2.34.2
 schedule==1.2.2
 urllib3>=2.8.0
